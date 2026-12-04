@@ -1,25 +1,3 @@
-# Christian González Pérez
+# English profile moved to the default README
 
-**Aerospace engineer · Simulation, control and scientific software**
-
-[Español](README.md) · [CV in English](cv.pdf) · [Currículum en español](cv-es.pdf) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)
-
-I am interested in building tools that connect aerospace engineering and software, from vehicle simulation and control to aeronautical meteorology and applied artificial intelligence. I hold a degree in Aerospace Engineering from the University of León, where I received the Extraordinary End-of-Degree Award.
-
-## Selected projects
-
-### [Neural control of a quadcopter](https://github.com/ChristianGonper/modelado-control-dron-v2)
-
-My undergraduate thesis investigates whether neural networks can replace specialised position controllers for trajectory tracking. I designed a six-degree-of-freedom simulator and compared classical and neural control under reproducible conditions. The study was conducted in simulation, and the results depend on the trajectory evaluated.
-
-[Project and thesis](https://christiangonper.github.io/modelado-control-dron-v2/) · [Repository](https://github.com/ChristianGonper/modelado-control-dron-v2)
-
-### [SkyBrief](https://github.com/ChristianGonper/briefing-meteorologico-aeronautico)
-
-An aeronautical weather application for exploring flight conditions across Europe. It brings together METAR and TAF reports, weather maps and route profiles, with indicators for hazards such as icing and wind shear.
-
-[Explore SkyBrief](https://github.com/ChristianGonper/briefing-meteorologico-aeronautico)
-
-## Contact
-
-[christian.gonzalez.perez@pm.me](mailto:christian.gonzalez.perez@pm.me) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)
+[English profile](README.md) · [Perfil en español](README.es.md) · [CV in English](cv.pdf) · [Currículum en español](cv-es.pdf)
