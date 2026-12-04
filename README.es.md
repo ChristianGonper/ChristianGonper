@@ -4,7 +4,9 @@
 
 [English](README.md) · [Currículum en español](cv-es.pdf) · [CV in English](cv.pdf) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)
 
-Me interesa desarrollar herramientas que conecten la ingeniería aeroespacial y el software: desde la simulación y el control de vehículos hasta la meteorología aeronáutica y la inteligencia artificial aplicada. Soy graduado en Ingeniería Aeroespacial por la Universidad de León, con Premio Extraordinario de Fin de Carrera.
+Desarrollo software para ingeniería aeroespacial, con especial interés en simulación, control y computación científica. Soy graduado en Ingeniería Aeroespacial por la Universidad de León, con Premio Extraordinario de Fin de Carrera.
+
+Mis herramientas principales son Python y MATLAB. Trabajo con agentes de programación siguiendo una metodología basada en requisitos claros, implementación por etapas y revisión de resultados.
 
 ## Proyectos destacados
 
