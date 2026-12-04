@@ -12,7 +12,7 @@ Me interesa desarrollar herramientas que conecten la ingeniería aeroespacial y 
 
 Aplicación web interactiva para comparar lugares y fechas de aterrizaje lunar según la iluminación solar y la visibilidad directa de la Tierra. Integré en Python efemérides SPICE y datos de relieve de LRO/LOLA, construí la interfaz con React y Three.js y desplegué la API en Google Cloud Run y el frontend en Cloudflare Pages. ILARGI fue uno de los dos [Global Nominees seleccionados en Bilbao](https://www.42urduliz.com/blog/globla-nominees-nasa-space-apps-challenge-2026/) en el NASA Space Apps Challenge 2026.
 
-[Probar la aplicación](https://ilargi.pages.dev/) · [Ver el código](https://github.com/ChristianGonper/ilargi)
+[Probar la aplicación](https://ilargi.pages.dev/) · [Ver el código](https://github.com/ChristianGonper/ilargi) · [Ficha de Space Apps](https://www.spaceappschallenge.org/2026/find-a-team/ilargi/)
 
 ### [Control neuronal de un cuadricóptero](https://github.com/ChristianGonper/modelado-control-dron-v2)
 
