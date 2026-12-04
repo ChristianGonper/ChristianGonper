@@ -12,7 +12,7 @@ I am interested in building tools that connect aerospace engineering and softwar
 
 An interactive web app for comparing lunar landing sites and dates by solar illumination and direct Earth visibility. I integrated SPICE ephemerides and LRO/LOLA terrain data in Python, built the React/Three.js interface, and deployed the API on Google Cloud Run and the frontend on Cloudflare Pages. ILARGI was one of two [Global Nominees selected in Bilbao](https://www.42urduliz.com/blog/globla-nominees-nasa-space-apps-challenge-2026/) at NASA Space Apps Challenge 2026.
 
-[Try the app](https://ilargi.pages.dev/) · [View the code](https://github.com/ChristianGonper/ilargi)
+[Try the app](https://ilargi.pages.dev/) · [View the code](https://github.com/ChristianGonper/ilargi) · [Space Apps project](https://www.spaceappschallenge.org/2026/find-a-team/ilargi/)
 
 ### [Neural control of a quadcopter](https://github.com/ChristianGonper/modelado-control-dron-v2)
 
