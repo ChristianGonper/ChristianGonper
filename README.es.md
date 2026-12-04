@@ -18,7 +18,7 @@ Aplicación web interactiva para comparar lugares y fechas de aterrizaje lunar s
 
 ### [Control neuronal de un cuadricóptero](https://github.com/ChristianGonper/modelado-control-dron-v2)
 
-Mi trabajo de fin de grado estudia si las redes neuronales pueden sustituir controladores de posición especializados en el seguimiento de trayectorias. Para ello diseñé un simulador de seis grados de libertad y comparé control clásico y neuronal en condiciones reproducibles. El estudio se realizó en simulación y sus resultados dependen de la trayectoria evaluada.
+Mi trabajo de fin de grado estudia si las redes neuronales pueden sustituir controladores de posición especializados en el seguimiento de trayectorias. Para ello diseñé un simulador de seis grados de libertad y comparé control clásico y neuronal en condiciones reproducibles. En simulación, una sola MLP entrenada igualó o redujo el error medio de varios controladores PD ajustados por separado en nuevas combinaciones de trayectorias conocidas, sin tener que cambiar de controlador. No generalizó bien a tipos de movimiento completamente nuevos.
 
 [Ver el proyecto y la memoria](https://christiangonper.github.io/modelado-control-dron-v2/) · [Repositorio](https://github.com/ChristianGonper/modelado-control-dron-v2)
 
