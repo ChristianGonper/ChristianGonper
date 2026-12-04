@@ -18,7 +18,7 @@ An interactive web app for comparing lunar landing sites and dates by solar illu
 
 ### [Neural control of a quadcopter](https://github.com/ChristianGonper/modelado-control-dron-v2)
 
-My undergraduate thesis investigates whether neural networks can replace specialised position controllers for trajectory tracking. I designed a six-degree-of-freedom simulator and compared classical and neural control under reproducible conditions. In simulation, a single trained MLP matched or reduced the average tracking error of separately tuned PD controllers on new combinations of familiar trajectories, without switching controllers. It did not generalise well to entirely new motion types.
+My undergraduate thesis investigates whether neural networks can replace specialised position controllers for trajectory tracking. I designed a six-degree-of-freedom simulator and compared classical and neural control under reproducible conditions. In simulation, a single trained MLP matched or reduced the average tracking error of separately tuned PD controllers on new combinations of familiar trajectories, without switching controllers. It did not generalise well to entirely new motion types. The LSTM performed better on some trajectories but lost accuracy on the fastest ones.
 
 [Project and thesis](https://christiangonper.github.io/modelado-control-dron-v2/) · [Repository](https://github.com/ChristianGonper/modelado-control-dron-v2)
 
