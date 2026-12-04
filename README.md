@@ -4,7 +4,9 @@
 
 [Español](README.es.md) · [CV in English](cv.pdf) · [Currículum en español](cv-es.pdf) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)
 
-I am interested in building tools that connect aerospace engineering and software, from vehicle simulation and control to aeronautical meteorology and applied artificial intelligence. I hold a degree in Aerospace Engineering from the University of León, where I received the Extraordinary End-of-Degree Award.
+I build software for aerospace engineering, with a focus on simulation, control and scientific computing. I graduated in Aerospace Engineering from the University of León and received its Extraordinary End-of-Degree Award.
+
+Python and MATLAB are my main tools. I use coding agents as part of a development workflow based on clear requirements, implementation in stages and review of results.
 
 ## Selected projects
 
