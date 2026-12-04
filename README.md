@@ -1,25 +1,25 @@
 # Christian González Pérez
 
-**Ingeniero aeroespacial · Simulación, control y software científico**
+**Aerospace engineer · Simulation, control and scientific software**
 
-[English](README.en.md) · [Currículum en español](cv-es.pdf) · [CV in English](cv.pdf) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)
+[Español](README.es.md) · [CV in English](cv.pdf) · [Currículum en español](cv-es.pdf) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)
 
-Me interesa desarrollar herramientas que conecten la ingeniería aeroespacial y el software: desde la simulación y el control de vehículos hasta la meteorología aeronáutica y la inteligencia artificial aplicada. Soy graduado en Ingeniería Aeroespacial por la Universidad de León, con Premio Extraordinario de Fin de Carrera.
+I am interested in building tools that connect aerospace engineering and software, from vehicle simulation and control to aeronautical meteorology and applied artificial intelligence. I hold a degree in Aerospace Engineering from the University of León, where I received the Extraordinary End-of-Degree Award.
 
-## Proyectos destacados
+## Selected projects
 
-### [Control neuronal de un cuadricóptero](https://github.com/ChristianGonper/modelado-control-dron-v2)
+### [Neural control of a quadcopter](https://github.com/ChristianGonper/modelado-control-dron-v2)
 
-Mi trabajo de fin de grado estudia si las redes neuronales pueden sustituir controladores de posición especializados en el seguimiento de trayectorias. Para ello diseñé un simulador de seis grados de libertad y comparé control clásico y neuronal en condiciones reproducibles. El estudio se realizó en simulación y sus resultados dependen de la trayectoria evaluada.
+My undergraduate thesis investigates whether neural networks can replace specialised position controllers for trajectory tracking. I designed a six-degree-of-freedom simulator and compared classical and neural control under reproducible conditions. The study was conducted in simulation, and the results depend on the trajectory evaluated.
 
-[Ver el proyecto y la memoria](https://christiangonper.github.io/modelado-control-dron-v2/) · [Repositorio](https://github.com/ChristianGonper/modelado-control-dron-v2)
+[Project and thesis](https://christiangonper.github.io/modelado-control-dron-v2/) · [Repository](https://github.com/ChristianGonper/modelado-control-dron-v2)
 
 ### [SkyBrief](https://github.com/ChristianGonper/briefing-meteorologico-aeronautico)
 
-Una aplicación de meteorología aeronáutica para explorar las condiciones de vuelo en Europa. Permite consultar y comprender partes METAR y TAF, examinar mapas meteorológicos y analizar una ruta entre aeropuertos mediante perfiles e indicadores de riesgos como el engelamiento o la cizalladura.
+An aeronautical weather application for exploring flight conditions across Europe. It brings together METAR and TAF reports, weather maps and route profiles, with indicators for hazards such as icing and wind shear.
 
-[Explorar SkyBrief](https://github.com/ChristianGonper/briefing-meteorologico-aeronautico)
+[Explore SkyBrief](https://github.com/ChristianGonper/briefing-meteorologico-aeronautico)
 
-## Contacto
+## Contact
 
 [christian.gonzalez.perez@pm.me](mailto:christian.gonzalez.perez@pm.me) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)
