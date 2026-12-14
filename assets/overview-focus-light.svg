@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="196" viewBox="0 0 400 196" role="img" aria-label="Engineering focus: Flight dynamics and 6DOF simulation (Python, MATLAB), neural and classical control (MLP, GRU, LSTM, PD), lunar and orbital geometry (SPICE, LRO/LOLA), and scientific web applications (React, Three.js, ERA5).">
+  <title>Engineering focus: Flight dynamics and 6DOF simulation (Python, MATLAB), neural and classical control (MLP, GRU, LSTM, PD), lunar and orbital geometry (SPICE, LRO/LOLA), and scientific web applications (React, Three.js, ERA5).</title>
+  <rect x="0.5" y="0.5" width="399" height="195" rx="11.5" fill="#f6f8fa" stroke="#e4e9ee" stroke-width="1"/>
+  <text x="20" y="28" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.08em">ENGINEERING FOCUS</text>
+  <text x="380" y="28" text-anchor="end" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">BSc AEROSPACE</text>
+  <clipPath id="focus-bar"><rect x="20" y="42" width="360" height="7" rx="3.5"/></clipPath>
+  <g clip-path="url(#focus-bar)">
+    <rect x="20.0" y="42" width="221.2" height="7" fill="#3572A5"/>
+    <rect x="243.2" y="42" width="114.8" height="7" fill="#3178c6"/>
+    <rect x="360.0" y="42" width="12.1" height="7" fill="#f1e05a"/>
+    <rect x="374.1" y="42" width="5.9" height="7" fill="#e16737"/>
+  </g>
+  <circle cx="23.5" cy="62" r="3" fill="#3572A5"/>
+  <text x="30.0" y="65.5" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5">Python 63%</text>
+  <circle cx="101.5" cy="62" r="3" fill="#3178c6"/>
+  <text x="108.0" y="65.5" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5">TypeScript 33%</text>
+  <circle cx="203.5" cy="62" r="3" fill="#f1e05a"/>
+  <text x="210.0" y="65.5" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5">JavaScript 3%</text>
+  <circle cx="299.5" cy="62" r="3" fill="#e16737"/>
+  <text x="306.0" y="65.5" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5">MATLAB &lt;1%</text>
+  <line x1="20" y1="79" x2="380" y2="79" stroke="#dce2e8" stroke-width="1"/>
+  <text x="20" y="101" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Flight dynamics &amp; 6DOF</text>
+  <text x="380" y="101" text-anchor="end" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">Python · MATLAB</text>
+  <text x="20" y="125" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Neural &amp; classical control</text>
+  <text x="380" y="125" text-anchor="end" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">MLP · GRU · LSTM · PD</text>
+  <text x="20" y="149" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Lunar &amp; orbital geometry</text>
+  <text x="380" y="149" text-anchor="end" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">SPICE · LRO/LOLA</text>
+  <text x="20" y="173" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Scientific &amp; aviation web</text>
+  <text x="380" y="173" text-anchor="end" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">React · Three.js · ERA5</text>
+</svg>
