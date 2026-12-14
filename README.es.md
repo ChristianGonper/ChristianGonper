@@ -8,26 +8,51 @@ Desarrollo software para ingeniería aeroespacial, con especial interés en simu
 
 Mis herramientas principales son Python y MATLAB. Trabajo con agentes de programación siguiendo una metodología basada en requisitos claros, implementación por etapas y revisión de resultados.
 
-## Proyectos destacados
+<!-- profile:overview:start -->
+<p>
+<picture><source media="not all and (min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/overview-focus-dark.svg" width="49.55%"><img src="assets/overview-focus-light.svg" width="49.55%" alt=""></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/overview-focus-dark.svg" width="100%"><img src="assets/overview-focus-light.svg" width="100%" alt="Áreas de ingeniería: dinámica de vuelo y simulación 6DOF, control neuronal y clásico, geometría lunar y orbital, y aplicaciones web científicas."></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0.8%"><img src="assets/gap.svg" width="0" alt=""></picture><!--
+--><picture><source media="not all and (min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/overview-activity-dark.svg" width="49.55%"><img src="assets/overview-activity-light.svg" width="49.55%" alt=""></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/overview-activity-dark.svg" width="100%"><img src="assets/overview-activity-light.svg" width="100%" alt="Actividad e hitos: 854 contribuciones en los últimos 12 meses. Global Nominee NASA Space Apps 2026, Premio Extraordinario ULe, EIIIA Prototype Competition."></picture>
+</p>
+<!-- profile:overview:end -->
 
-### [ILARGI · Explorador de lugares de aterrizaje lunar](https://github.com/ChristianGonper/ilargi)
+<!-- profile:featured:start -->
+### Proyectos destacados
 
-Aplicación web interactiva para comparar lugares y fechas de aterrizaje lunar según la iluminación solar y la visibilidad directa de la Tierra. Integré en Python efemérides SPICE y datos de relieve de LRO/LOLA, construí la interfaz con React y Three.js y desplegué la API en Google Cloud Run y el frontend en Cloudflare Pages. ILARGI fue uno de los dos [Global Nominees seleccionados en Bilbao](https://www.42urduliz.com/blog/globla-nominees-nasa-space-apps-challenge-2026/) en el NASA Space Apps Challenge 2026.
+<p>
+<a href="https://github.com/ChristianGonper/ilargi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ilargi-dark.svg" width="100%"><img src="assets/project-ilargi-light.svg" width="100%" alt="ILARGI: explorador interactivo de lugares de aterrizaje lunar con efemérides SPICE y datos LRO/LOLA. Global Nominee NASA Space Apps 2026."></picture></a><br>
+<a href="https://github.com/ChristianGonper/modelado-control-dron-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-quadcopter-dark.svg" width="100%"><img src="assets/project-quadcopter-light.svg" width="100%" alt="Control neuronal de un cuadricóptero 6DOF: simulador y comparación reproducible entre PD, MLP, GRU y LSTM."></picture></a><br>
+<a href="https://github.com/ChristianGonper/briefing-meteorologico-aeronautico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-skybrief-dark.svg" width="100%"><img src="assets/project-skybrief-light.svg" width="100%" alt="SkyBrief: briefing meteorológico aeronáutico para Europa con METAR/TAF, mapas ERA5 y perfiles verticales WGS84."></picture></a>
+</p>
+<!-- profile:featured:end -->
 
-[Probar la aplicación](https://ilargi.pages.dev/) · [Web del proyecto](https://christiangonper.github.io/ilargi-info/?lang=es) · [Ver el código](https://github.com/ChristianGonper/ilargi) · [Ficha de Space Apps](https://www.spaceappschallenge.org/2026/find-a-team/ilargi/)
+<!-- profile:links:start -->
+### Demos y memoria
 
-### [Control neuronal de un cuadricóptero](https://github.com/ChristianGonper/modelado-control-dron-v2)
+<p>
+<a href="https://christiangonper.github.io/ilargi-info/?lang=es"><picture><source media="not all and (min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/link-ilargi-info-dark.svg" width="49.55%"><img src="assets/link-ilargi-info-light.svg" width="49.55%" alt=""></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/link-ilargi-info-dark.svg" width="100%"><img src="assets/link-ilargi-info-light.svg" width="100%" alt="ILARGI Showcase (ilargi-info): recorrido visual del proyecto y acceso a la aplicación en vivo."></picture></a><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0.8%"><img src="assets/gap.svg" width="0" alt=""></picture><!--
+--><a href="https://github.com/ChristianGonper/modelado-control-dron-v2/blob/main/site/assets/reports/TFG_Report_en.pdf"><picture><source media="not all and (min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/link-thesis-en-dark.svg" width="49.55%"><img src="assets/link-thesis-en-light.svg" width="49.55%" alt=""></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/link-thesis-en-dark.svg" width="100%"><img src="assets/link-thesis-en-light.svg" width="100%" alt="Memoria del TFG en inglés (PDF): control neuronal de un cuadricóptero 6DOF."></picture></a>
+</p>
 
-Mi trabajo de fin de grado estudia si las redes neuronales pueden sustituir controladores de posición especializados en el seguimiento de trayectorias. Para ello diseñé un simulador de seis grados de libertad y comparé control clásico y neuronal en condiciones reproducibles. En simulación, una sola MLP entrenada igualó o redujo el error medio de varios controladores PD ajustados por separado en nuevas combinaciones de trayectorias conocidas, sin tener que cambiar de controlador. No generalizó bien a tipos de movimiento completamente nuevos. La LSTM rindió mejor en algunas trayectorias, pero perdió precisión en las más rápidas.
+<sub>También disponible: [Probar ILARGI](https://ilargi.pages.dev/) · [Web del TFG](https://christiangonper.github.io/modelado-control-dron-v2/) · [Memoria en español (PDF)](https://github.com/ChristianGonper/modelado-control-dron-v2/blob/main/site/assets/reports/TFG_Memoria_es.pdf)</sub>
+<!-- profile:links:end -->
 
-[Ver el proyecto y la memoria](https://christiangonper.github.io/modelado-control-dron-v2/) · [Repositorio](https://github.com/ChristianGonper/modelado-control-dron-v2)
+<!-- profile:repos:start -->
+### Repositorios
 
-### [SkyBrief](https://github.com/ChristianGonper/briefing-meteorologico-aeronautico)
+<table>
+<tr>
+<th width="1000" align="left">Espacio</th>
+<th width="1000" align="left">Dinámica de vuelo y control</th>
+<th width="1000" align="left">Meteorología aeronáutica</th>
+</tr>
+<tr>
+<td valign="top"><img src="assets/lang/typescript.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/ilargi">ilargi</a>&nbsp;★&nbsp;4<br><img src="assets/lang/javascript.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/ilargi-info">ilargi-info</a></td>
+<td valign="top"><img src="assets/lang/python.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/modelado-control-dron-v2">modelado-control-dron-v2</a>&nbsp;★&nbsp;2<br><img src="assets/lang/matlab.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/Helicopter-Blade-Vibration-Analysis">Helicopter-Blade-Vibration-Analysis</a></td>
+<td valign="top"><img src="assets/lang/typescript.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/briefing-meteorologico-aeronautico">briefing-meteorologico-aeronautico</a></td>
+</tr>
+</table>
+<!-- profile:repos:end -->
 
-Una aplicación de meteorología aeronáutica para explorar las condiciones de vuelo en Europa. Permite consultar y comprender partes METAR y TAF, examinar mapas meteorológicos y analizar una ruta entre aeropuertos mediante perfiles e indicadores de riesgos como el engelamiento o la cizalladura.
-
-[Explorar SkyBrief](https://github.com/ChristianGonper/briefing-meteorologico-aeronautico)
-
-## Contacto
+---
 
 [christian.gonzalez.perez@pm.me](mailto:christian.gonzalez.perez@pm.me) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)

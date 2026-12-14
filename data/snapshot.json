@@ -1,0 +1,298 @@
+{
+  "fetchedAt": "2026-12-14T00:03:25Z",
+  "totalContributions": 854,
+  "totalCommits": 804,
+  "weeklyContributions": [
+    1,
+    0,
+    3,
+    5,
+    11,
+    24,
+    11,
+    43,
+    4,
+    0,
+    2,
+    0,
+    97,
+    47,
+    55,
+    84,
+    20,
+    42,
+    34,
+    4,
+    26,
+    7,
+    26,
+    29,
+    23,
+    18,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    30,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    82,
+    89,
+    0,
+    12,
+    9,
+    0
+  ],
+  "repos": {
+    "briefing-meteorologico-aeronautico": {
+      "name": "briefing-meteorologico-aeronautico",
+      "description": "AeroLab SkyBrief \u2014 European aviation weather briefing app with live METAR/TAF, Copernicus ERA5 synoptic maps, and WGS84 vertical profiles (EIIIA Prototype Competition)",
+      "url": "https://github.com/ChristianGonper/briefing-meteorologico-aeronautico",
+      "homepageUrl": "",
+      "stars": 0,
+      "pushedAt": "2026-12-12T18:15:52Z",
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "size": 180513
+        },
+        {
+          "name": "Python",
+          "size": 167584
+        },
+        {
+          "name": "CSS",
+          "size": 4119
+        },
+        {
+          "name": "HTML",
+          "size": 684
+        }
+      ]
+    },
+    "ilargi-info": {
+      "name": "ilargi-info",
+      "description": "Public showcase website for ILARGI (Interactive Lunar Analyzer for Radiance, Geometry, and Intervisibility) \u2014 NASA Space Apps Challenge 2026",
+      "url": "https://github.com/ChristianGonper/ilargi-info",
+      "homepageUrl": "",
+      "stars": 0,
+      "pushedAt": "2026-12-12T17:47:17Z",
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "size": 72802
+        },
+        {
+          "name": "CSS",
+          "size": 22992
+        },
+        {
+          "name": "HTML",
+          "size": 4408
+        }
+      ]
+    },
+    "ChristianGonper": {
+      "name": "ChristianGonper",
+      "description": "Presentaci\u00f3n personal y curr\u00edculum",
+      "url": "https://github.com/ChristianGonper/ChristianGonper",
+      "homepageUrl": "",
+      "stars": 0,
+      "pushedAt": "2026-12-12T17:43:24Z",
+      "primaryLanguage": null,
+      "languages": []
+    },
+    "modelado-control-dron-v2": {
+      "name": "modelado-control-dron-v2",
+      "description": "Simulador 6DOF de cuadric\u00f3ptero y NeuroFlight: comparaci\u00f3n de control cl\u00e1sico y neuronal en misiones simuladas.",
+      "url": "https://github.com/ChristianGonper/modelado-control-dron-v2",
+      "homepageUrl": "https://christiangonper.github.io/modelado-control-dron-v2/",
+      "stars": 2,
+      "pushedAt": "2026-12-02T13:24:34Z",
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "size": 970341
+        },
+        {
+          "name": "TypeScript",
+          "size": 174900
+        },
+        {
+          "name": "CSS",
+          "size": 1155
+        },
+        {
+          "name": "JavaScript",
+          "size": 1041
+        },
+        {
+          "name": "HTML",
+          "size": 867
+        }
+      ]
+    },
+    "ilargi": {
+      "name": "ilargi",
+      "description": "ILARGI: Interactive Lunar Analyzer for Radiance, Geometry, and Intervisibility",
+      "url": "https://github.com/ChristianGonper/ilargi",
+      "homepageUrl": "https://ilargi.pages.dev",
+      "stars": 4,
+      "pushedAt": "2026-11-15T20:17:27Z",
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "size": 347746
+        },
+        {
+          "name": "Python",
+          "size": 216242
+        },
+        {
+          "name": "CSS",
+          "size": 45166
+        },
+        {
+          "name": "PowerShell",
+          "size": 7687
+        },
+        {
+          "name": "Dockerfile",
+          "size": 1100
+        },
+        {
+          "name": "HTML",
+          "size": 690
+        }
+      ]
+    },
+    "riesgo-engelamiento-v2": {
+      "name": "riesgo-engelamiento-v2",
+      "description": "",
+      "url": "https://github.com/ChristianGonper/riesgo-engelamiento-v2",
+      "homepageUrl": "",
+      "stars": 0,
+      "pushedAt": "2026-08-03T08:07:15Z",
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "size": 340062
+        },
+        {
+          "name": "TypeScript",
+          "size": 25227
+        },
+        {
+          "name": "CSS",
+          "size": 4688
+        },
+        {
+          "name": "JavaScript",
+          "size": 1257
+        },
+        {
+          "name": "HTML",
+          "size": 354
+        }
+      ]
+    },
+    "simulador-riesgos-aeronauticos": {
+      "name": "simulador-riesgos-aeronauticos",
+      "description": "",
+      "url": "https://github.com/ChristianGonper/simulador-riesgos-aeronauticos",
+      "homepageUrl": "",
+      "stars": 0,
+      "pushedAt": "2026-05-27T11:54:39Z",
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "size": 470160
+        }
+      ]
+    },
+    "Helicopter-Blade-Vibration-Analysis": {
+      "name": "Helicopter-Blade-Vibration-Analysis",
+      "description": "",
+      "url": "https://github.com/ChristianGonper/Helicopter-Blade-Vibration-Analysis",
+      "homepageUrl": "",
+      "stars": 0,
+      "pushedAt": "2026-04-03T20:20:04Z",
+      "primaryLanguage": "MATLAB",
+      "languages": [
+        {
+          "name": "MATLAB",
+          "size": 9808
+        }
+      ]
+    },
+    "voice-stall": {
+      "name": "voice-stall",
+      "description": "",
+      "url": "https://github.com/ChristianGonper/voice-stall",
+      "homepageUrl": "",
+      "stars": 0,
+      "pushedAt": "2026-03-21T15:45:10Z",
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "size": 54850
+        },
+        {
+          "name": "TypeScript",
+          "size": 35052
+        },
+        {
+          "name": "CSS",
+          "size": 13449
+        },
+        {
+          "name": "Rust",
+          "size": 9042
+        },
+        {
+          "name": "PowerShell",
+          "size": 4841
+        },
+        {
+          "name": "JavaScript",
+          "size": 1393
+        }
+      ]
+    },
+    "NASA-Space-Apps-2024": {
+      "name": "NASA-Space-Apps-2024",
+      "description": "",
+      "url": "https://github.com/ChristianGonper/NASA-Space-Apps-2024",
+      "homepageUrl": "",
+      "stars": 0,
+      "pushedAt": "2024-10-06T21:05:36Z",
+      "primaryLanguage": "Jupyter Notebook",
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "size": 117922
+        },
+        {
+          "name": "Python",
+          "size": 18732
+        }
+      ]
+    }
+  }
+}
