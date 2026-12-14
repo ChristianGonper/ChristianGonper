@@ -2,57 +2,41 @@
 
 **Aerospace engineer · Simulation, control and scientific software**
 
+I build software for lunar landing analysis, flight simulation and aviation weather. I received the Extraordinary End-of-Degree Award in Aerospace Engineering from the University of León.
+
 [Español](README.es.md) · [CV in English](cv.pdf) · [Currículum en español](cv-es.pdf) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)
 
-I build software for aerospace engineering, with a focus on simulation, control and scientific computing. I graduated in Aerospace Engineering from the University of León and received its Extraordinary End-of-Degree Award.
-
-Python and MATLAB are my main tools. I use coding agents as part of a development workflow based on clear requirements, implementation in stages and review of results.
-
-<!-- profile:overview:start -->
-<p>
-<picture><source media="not all and (min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/overview-focus-dark.svg" width="49.55%"><img src="assets/overview-focus-light.svg" width="49.55%" alt=""></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/overview-focus-dark.svg" width="100%"><img src="assets/overview-focus-light.svg" width="100%" alt="Engineering focus: flight dynamics and 6DOF simulation, neural and classical control, lunar and orbital geometry, and scientific web applications."></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0.8%"><img src="assets/gap.svg" width="0" alt=""></picture><!--
---><picture><source media="not all and (min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/overview-activity-dark.svg" width="49.55%"><img src="assets/overview-activity-light.svg" width="49.55%" alt=""></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/overview-activity-dark.svg" width="100%"><img src="assets/overview-activity-light.svg" width="100%" alt="Activity and milestones: 854 contributions in the last 12 months. NASA Space Apps 2026 Global Nominee, Extraordinary Degree Award ULe, EIIIA Prototype Competition."></picture>
-</p>
-<!-- profile:overview:end -->
-
-<!-- profile:featured:start -->
 ### Selected projects
 
 <p>
-<a href="https://github.com/ChristianGonper/ilargi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ilargi-dark.svg" width="100%"><img src="assets/project-ilargi-light.svg" width="100%" alt="ILARGI: interactive lunar landing site explorer built with SPICE ephemerides and LRO/LOLA terrain data. NASA Space Apps 2026 Global Nominee."></picture></a><br>
-<a href="https://github.com/ChristianGonper/modelado-control-dron-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-quadcopter-dark.svg" width="100%"><img src="assets/project-quadcopter-light.svg" width="100%" alt="Quadcopter 6DOF &amp; Neural Control: reproducible flight simulator comparing PD, MLP, GRU and LSTM trajectory tracking."></picture></a><br>
-<a href="https://github.com/ChristianGonper/briefing-meteorologico-aeronautico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-skybrief-dark.svg" width="100%"><img src="assets/project-skybrief-light.svg" width="100%" alt="SkyBrief: European aviation weather briefing with live METAR/TAF, Copernicus ERA5 synoptic maps and WGS84 vertical profiles."></picture></a>
-</p>
-<!-- profile:featured:end -->
-
-<!-- profile:links:start -->
-### Showcase & thesis
+<a href="https://github.com/ChristianGonper/ilargi"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/project-ilargi-mobile-dark.svg">
+  <source media="(max-width: 760px)" srcset="assets/project-ilargi-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-ilargi-dark.svg">
+  <img width="100%" src="assets/project-ilargi-light.svg" alt="01   /   LUNAR LANDING SITE NAVIGATOR ILARGI Where and when should we land on the Moon? Compare up to ten sites to find periods with sunlight and a direct view of Earth. NASA Space Apps 2026  ·  Global Nominee">
+</picture></a><br>
+<a href="https://ilargi.pages.dev/">Launch ILARGI</a> · <a href="https://christiangonper.github.io/ilargi-info/">Challenge and solution</a> · <a href="https://github.com/ChristianGonper/ilargi">Source code</a></p>
 
 <p>
-<a href="https://christiangonper.github.io/ilargi-info/"><picture><source media="not all and (min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/link-ilargi-info-dark.svg" width="49.55%"><img src="assets/link-ilargi-info-light.svg" width="49.55%" alt=""></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/link-ilargi-info-dark.svg" width="100%"><img src="assets/link-ilargi-info-light.svg" width="100%" alt="ILARGI Showcase (ilargi-info): visual walkthrough of the lunar explorer, methodology and live app."></picture></a><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0.8%"><img src="assets/gap.svg" width="0" alt=""></picture><!--
---><a href="https://github.com/ChristianGonper/modelado-control-dron-v2/blob/main/site/assets/reports/TFG_Report_en.pdf"><picture><source media="not all and (min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/link-thesis-en-dark.svg" width="49.55%"><img src="assets/link-thesis-en-light.svg" width="49.55%" alt=""></picture><picture><source media="(min-width: 1100px)" srcset="assets/gap.svg" width="0"><source media="(prefers-color-scheme: dark)" srcset="assets/link-thesis-en-dark.svg" width="100%"><img src="assets/link-thesis-en-light.svg" width="100%" alt="BSc Thesis in English (PDF): neural position control of a 6DOF quadcopter."></picture></a>
-</p>
+<a href="https://github.com/ChristianGonper/modelado-control-dron-v2"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/project-quadcopter-mobile-dark.svg">
+  <source media="(max-width: 760px)" srcset="assets/project-quadcopter-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-quadcopter-dark.svg">
+  <img width="100%" src="assets/project-quadcopter-light.svg" alt="02   /   FLIGHT CONTROL Quadcopter 6DOF Compare how PD, MLP, GRU and LSTM controllers track a flight path in 33 simulated scenarios. BSc thesis  ·  Python  /  PyTorch">
+</picture></a><br>
+<a href="https://github.com/ChristianGonper/modelado-control-dron-v2/blob/main/site/assets/reports/TFG_Report_en.pdf">Thesis (PDF)</a> · <a href="https://christiangonper.github.io/modelado-control-dron-v2/en/">Thesis website</a> · <a href="https://github.com/ChristianGonper/modelado-control-dron-v2">Source code</a></p>
 
-<sub>Also available: [Try ILARGI live](https://ilargi.pages.dev/) · [Thesis website](https://christiangonper.github.io/modelado-control-dron-v2/en/) · [Spanish thesis (PDF)](https://github.com/ChristianGonper/modelado-control-dron-v2/blob/main/site/assets/reports/TFG_Memoria_es.pdf)</sub>
-<!-- profile:links:end -->
+<p>
+<a href="https://github.com/ChristianGonper/briefing-meteorologico-aeronautico"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/project-skybrief-mobile-dark.svg">
+  <source media="(max-width: 760px)" srcset="assets/project-skybrief-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-skybrief-dark.svg">
+  <img width="100%" src="assets/project-skybrief-light.svg" alt="03   /   AVIATION WEATHER SkyBrief Check airport conditions and explore how wind and temperature change along a flight route. METAR · TAF   /   ERA5   /   WGS84">
+</picture></a><br>
+<a href="https://github.com/ChristianGonper/briefing-meteorologico-aeronautico">SkyBrief source</a></p>
 
-<!-- profile:repos:start -->
-### Repositories
-
-<table>
-<tr>
-<th width="1000" align="left">Space</th>
-<th width="1000" align="left">Flight dynamics &amp; control</th>
-<th width="1000" align="left">Aviation weather</th>
-</tr>
-<tr>
-<td valign="top"><img src="assets/lang/typescript.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/ilargi">ilargi</a>&nbsp;★&nbsp;4<br><img src="assets/lang/javascript.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/ilargi-info">ilargi-info</a></td>
-<td valign="top"><img src="assets/lang/python.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/modelado-control-dron-v2">modelado-control-dron-v2</a>&nbsp;★&nbsp;2<br><img src="assets/lang/matlab.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/Helicopter-Blade-Vibration-Analysis">Helicopter-Blade-Vibration-Analysis</a></td>
-<td valign="top"><img src="assets/lang/typescript.svg" width="10" height="10" alt=""> <a href="https://github.com/ChristianGonper/briefing-meteorologico-aeronautico">briefing-meteorologico-aeronautico</a></td>
-</tr>
-</table>
-<!-- profile:repos:end -->
+Also in MATLAB · [Helicopter blade vibrations](https://github.com/ChristianGonper/Helicopter-Blade-Vibration-Analysis) — natural frequencies and mode shapes using the Rayleigh–Ritz method.
 
 ---
 
-[christian.gonzalez.perez@pm.me](mailto:christian.gonzalez.perez@pm.me) · [LinkedIn](https://www.linkedin.com/in/christiangonzalezperez/)
+[All repositories](https://github.com/ChristianGonper?tab=repositories) · [christian.gonzalez.perez@pm.me](mailto:christian.gonzalez.perez@pm.me)
